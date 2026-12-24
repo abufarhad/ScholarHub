@@ -9,7 +9,7 @@ name: Crawl & Deploy
 
 on:
   schedule:
-    - cron: "0 0,12 * * *" # every 12 hours — matches the spec's crawl cadence
+    - cron: "0 0 */3 * *" # every 3rd day at 00:00 UTC  matches the spec's crawl cadence
   workflow_dispatch: {} # manual "Run workflow" button
   push:
     branches: [main]
